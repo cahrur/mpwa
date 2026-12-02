@@ -2,7 +2,7 @@
   "dependencies": {
     "@anthropic-ai/sdk": "^0.57.0",
     "@google/generative-ai": "^0.24.1",
-    "baileys": "v7.0.0-rc.9",
+    "baileys": "v7.0.0-rc12",
     "axios": "^1.4.0",
     "crypto": "^1.0.1",
     "dotenv": "^16.3.1",
